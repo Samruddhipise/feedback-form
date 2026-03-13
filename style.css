@@ -1,0 +1,110 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+/* KEEP SAME BACKGROUND IMAGE */
+body{
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("dpgu-bg.webp");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+min-height:100vh;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:center;
+padding:10px;
+}
+
+/* BIGGER LOGO */
+.logo{
+width:680px;
+}
+
+/* MAIN CONTAINER */
+.main-container{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:10px 20px;
+}
+
+/* FORM CARD */
+.feedback-form{
+background:#f9fbff;
+padding:15px;
+width:680px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* TITLE STYLE */
+.form-title{
+text-align:center;
+margin-bottom:20px;
+color:#C62828;
+font-size:26px;
+font-weight:bold;
+white-space: nowrap;
+}
+
+/* LABELS */
+label{
+display:block;
+margin-top:12px;
+font-weight:bold;
+color:#333;
+}
+
+/* INPUTS */
+input,select,textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+/* BUTTON */
+button{
+margin-top:20px;
+width:100%;
+padding:12px;
+border:none;
+background: #C62828;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff9800;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:12px;
+background:#C62828;
+color:white;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+.logo{
+width:170px;
+}
+
+.feedback-form{
+width:100%;
+}
+}

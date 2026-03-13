@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DPGU Guest Lecture Feedback</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="header-container">
+<div class="logo-box">
+<img src="logo.jpeg" class="logo">
+</div>
+</header>
+
+<!-- FEEDBACK FORM SCREEN -->
+<div class="main-container" id="formPage">
+<form class="feedback-form" onsubmit="showThankYou(event)">
+<h4 class="form-title">Guest Lecture Feedback Form</h4>
+<label>Student Name</label>
+<input type="text" placeholder="Enter your name" required>
+<label>Department</label>
+<input type="text" placeholder="Enter department">
+
+<label>Year</label>
+<select>
+<option>Select Year</option>
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+<option>Final Year</option>
+</select>
+
+<h4>Rate the Lecture</h4>
+<label>Knowledge of Speaker</label>
+<select>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+
+<label>Communication Skills</label>
+<select>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+<label>Usefulness of Lecture</label>
+<select>
+<option>Very Useful</option>
+<option>Useful</option>
+<option>Average</option>
+<option>Not Useful</option>
+</select>
+<label>Overall Experience</label>
+<select>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+<label>Suggestions</label>
+<textarea rows="4" placeholder="Write your feedback"></textarea>
+<button type="submit">Submit Feedback</button>
+</form>
+</div>
+
+<!-- THANK YOU SCREEN -->
+<div id="thankYouPage" style="display:none; text-align:center; padding:80px;">
+<h1 style="color:#ffffff;">Thank You!😊</h1>
+<p style="color:#ffffff; font-size:20px; margin-top:10px;">
+Your feedback has been successfully submitted.
+</p>
+</div>
+<footer>
+
+<p>© 2026 DPGU | Guest Lecture Feedback System</p>
+</footer>
+<script>
+function showThankYou(event){
+event.preventDefault();
+document.getElementById("formPage").style.display="none";
+document.getElementById("thankYouPage").style.display="block";
+}
+</script>
+</body>
+</html>
